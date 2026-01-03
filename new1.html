@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSK Construction - Professional Construction Services</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">SSK Construction</div>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Building Your Future, One Brick at a Time</h1>
+      <p>Professional construction services for residential, commercial, and industrial projects. Quality, reliability, and excellence guaranteed.</p>
+      <a href="#contact" class="cta-button">Get Free Quote</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About SSK Construction</h2>
+      <p>With over 10 years of experience, SSK Construction delivers high-quality construction solutions across Goa and Karnataka. Licensed, insured, and committed to safety.</p>
+      <div class="stats">
+        <div class="stat">
+          <h3>50+</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat">
+          <h3>100+</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat">
+          <h3>15+</h3>
+          <p>Years Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service">
+          <div class="service-icon">🏠</div>
+          <h3>Residential</h3>
+          <p>Houses, apartments, villas – from foundation to finish.</p>
+        </div>
+        <div class="service">
+          <div class="service-icon">🏢</div>
+          <h3>Commercial</h3>
+          <p>Offices, retail spaces, warehouses.</p>
+        </div>
+        <div class="service">
+          <div class="service-icon">🔧</div>
+          <h3>Renovation</h3>
+          <p>Remodeling, interiors, extensions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project">
+          <div class="project-img">📷</div>
+          <h3>Villa in Anna Nagar</h3>
+          <p>Modern 4BHK villa, completed 2025.</p>
+        </div>
+        <div class="project">
+          <div class="project-img">📷</div>
+          <h3>Office Complex</h3>
+          <p>Commercial building in OMR, 10 floors.</p>
+        </div>
+        <div class="project">
+          <div class="project-img">📷</div>
+          <h3>Residence Renovation</h3>
+          <p>Full interior upgrade in T. Nagar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>Ready to start your project? Send us a message.</p>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Project Details" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><strong>Phone:</strong> +91 9511687344</p>
+        <p><strong>Email:</strong> info@sskconstruction.com</p>
+        <p><strong>Address:</strong> Margao, Goa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 SSK Construction. All rights reserved. | Goa, India</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Mobile menu toggle
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navMenu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
